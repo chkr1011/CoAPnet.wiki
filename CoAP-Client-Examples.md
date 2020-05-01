@@ -12,7 +12,7 @@ static async Task Main()
         var connectOptions = new CoapClientConnectOptionsBuilder()
             .WithHost("GW-B8D7AF2B3EA3.fritz.box")
             .WithPort(5684)
-            .WithTransportLayer(new DtlsCoapTransportLayerBuilder()
+            .WithDtlsTransportLayer(new DtlsCoapTransportOptionsBuilder()
                 .WithPreSharedKey("IDENTITY", "lqxbBH6o2eAKSo5A")
                 .Build())
             .Build();
