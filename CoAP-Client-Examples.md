@@ -12,9 +12,8 @@ static async Task Main()
         var connectOptions = new CoapClientConnectOptionsBuilder()
             .WithHost("GW-B8D7AF2B3EA3.fritz.box")
             .WithPort(5684)
-            .WithDtlsTransportLayer(new DtlsCoapTransportLayerOptionsBuilder()
-                .WithPreSharedKey("IDENTITY", "lqxbBH6o2eAKSo5A")
-                .Build())
+            .WithDtlsTransportLayer(o =>
+                o.WithPreSharedKey("727360dd-d27a-4ca0-9be8-f626de849d7a", "7x3A1gqWvu9cBGD7"))
             .Build();
 
         await coapClient.ConnectAsync(connectOptions, CancellationToken.None);
